@@ -1,7 +1,3 @@
-/**
- * Shared application configuration constants.
- * Keeps configuration values unified under a single source of truth.
- */
 export const API_URL = 'https://jsonplaceholder.typicode.com/users';
 
 export const DEFAULTS = {

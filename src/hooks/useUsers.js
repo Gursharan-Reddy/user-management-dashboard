@@ -2,10 +2,6 @@ import { useState, useEffect, useCallback } from 'react';
 import { fetchRemoteUsers } from '../api/userService';
 import { mapRawUserToSchema } from '../utils/helpers';
 
-/**
- * Custom Orchestration State Hook
- * Manages clean async fetching workflows, processing state boundaries, and visual runtime alert flags.
- */
 export const useUsers = () => {
   const [users, setUsers] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
